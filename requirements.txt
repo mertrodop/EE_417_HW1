@@ -1,0 +1,16 @@
+# PyTorch must be installed separately to pick the right CUDA/CPU build.
+# Visit https://pytorch.org/get-started/locally/ and copy the correct command.
+#
+# Example — CUDA 12.1:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#
+# Example — CPU only:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+torchvision
+albumentations
+Pillow
+numpy
+matplotlib
+ipykernel
+jupyter
